@@ -418,7 +418,7 @@ Without `--ai`, AI-powered criteria are **skipped** (not counted as failures).
 | `contributing` | 2 | No | CONTRIBUTING.md |
 | `api-docs` | 3 | No | OpenAPI/Swagger specs, JSDoc/TypeDoc config |
 | `codeowners` | 3 | No | CODEOWNERS file |
-| `ai-context` | 3 | No | CLAUDE.md, .cursorrules, copilot-instructions.md |
+| `ai-context` | 3 | No | AGENTS.md, CLAUDE.md, .cursorrules, copilot-instructions.md |
 | `architecture-docs` | 4 | No | Architecture docs, ADRs |
 | `readme-quality` | 5 | Yes | README effectiveness and completeness |
 | `docs-agent-friendliness` | 5 | Yes | Whether docs help AI agents understand the codebase |
